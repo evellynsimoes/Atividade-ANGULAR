@@ -1,0 +1,11 @@
+<app-header></app-header>
+
+<div class="todosCards">
+    @for (produto of produtos(); track $index) {
+    <div class="cardProdutos">
+        <img [src]="produto.img" [alt]="produto.nome">
+        <p>Nome: {{ produto.nome }}</p>
+        <p>Preço: R${{ produto.preco }}</p>
+    </div>
+    }
+</div>

@@ -1,0 +1,26 @@
+header{
+    background-color: rgb(171, 113, 226);
+    color: white;
+}
+
+nav{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+h1{
+    font-weight: bold;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.links{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 1rem;
+    font-weight: bold;
+    padding: 1rem;
+    font-size: 1.2rem;
+}

@@ -1,0 +1,33 @@
+.todosCards{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    align-items: center;
+    background-color: #e8e8e8; 
+    min-height: 100vh; 
+    padding: 2rem; 
+    flex-wrap: wrap; 
+    }
+
+
+.cardProdutos{
+    background-color: rgb(255, 255, 255);
+    width: 20rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 2rem;
+    padding: 1rem;
+}
+
+.cardProdutos:hover{
+    transform: translateY(-4px);
+    transition: 0.2s ease-in-out;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.272);
+}
+
+.cardProdutos img{
+    width: 12rem;
+    height: 15rem;
+    padding: 1rem;
+}
